@@ -21,7 +21,7 @@ from state import StateStore
 
 VoiceTarget = Union[discord.VoiceChannel, discord.StageChannel]
 
-logger = logging.getLogger("iqram-afk-bot")
+logger = logging.getLogger("simple-discord-AFK-bot")
 
 
 def format_duration(delta_seconds: float) -> str:

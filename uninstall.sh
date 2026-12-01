@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-SERVICE_NAME="iqram-afk-bot"
+SERVICE_NAME="simple-discord-AFK-bot"
 SERVICE_FILE="/etc/systemd/system/${SERVICE_NAME}.service"
 
 if [[ $EUID -eq 0 ]]; then

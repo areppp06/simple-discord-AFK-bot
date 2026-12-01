@@ -1,4 +1,4 @@
-# Discord AFK Voice Bot
+# simple-discord-AFK-bot
 
 A lightweight Discord bot that stays AFK in a voice channel indefinitely, controlled via Discord slash commands (`/join`, `/leave`, `/status`, `/ping`), with persistent channel state and one-command `systemd` server deployment.
 
@@ -25,8 +25,8 @@ A lightweight Discord bot that stays AFK in a voice channel indefinitely, contro
 ## Quick Server Installation (Linux + systemd)
 
 ```bash
-git clone <your-repo-url> iqram-afk-bot
-cd iqram-afk-bot
+git clone https://github.com/areppp06/simple-discord-AFK-bot.git
+cd simple-discord-AFK-bot
 chmod +x install.sh uninstall.sh
 ./install.sh
 ```
@@ -35,15 +35,15 @@ The installer will:
 1. Install `python3`, `python3-venv`, and `libopus0` (if needed).
 2. Create `.venv` and install `requirements.txt`.
 3. Prompt you for `DISCORD_TOKEN`, optional `GUILD_ID`, optional `DEFAULT_CHANNEL_ID`, and voice/rejoin preferences, saving them to `.env` (`chmod 600`).
-4. Create, enable, and start `iqram-afk-bot.service` in `systemd`.
+4. Create, enable, and start `simple-discord-AFK-bot.service` in `systemd`.
 
 ### Useful systemd Commands
 
 ```bash
-sudo systemctl status iqram-afk-bot
-sudo journalctl -u iqram-afk-bot -f
-sudo systemctl restart iqram-afk-bot
-sudo systemctl stop iqram-afk-bot
+sudo systemctl status simple-discord-AFK-bot
+sudo journalctl -u simple-discord-AFK-bot -f
+sudo systemctl restart simple-discord-AFK-bot
+sudo systemctl stop simple-discord-AFK-bot
 ```
 
 To remove the systemd service:

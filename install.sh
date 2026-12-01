@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-SERVICE_NAME="iqram-afk-bot"
+SERVICE_NAME="simple-discord-AFK-bot"
 INSTALL_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 ENV_FILE="${INSTALL_DIR}/.env"
 VENV_DIR="${INSTALL_DIR}/.venv"
@@ -156,7 +156,7 @@ echo ""
 echo "Installing systemd service at ${SERVICE_FILE}..."
 ${SUDO} tee "${SERVICE_FILE}" >/dev/null <<EOF
 [Unit]
-Description=Iqram Discord AFK Voice Bot
+Description=Simple Discord AFK Voice Bot
 After=network-online.target
 Wants=network-online.target
 
